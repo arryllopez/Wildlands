@@ -32,7 +32,7 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
-@Mod(Wildlands.MODID)
+@Mod(Wildlands.MOD_ID)
 public class Wildlands {
     // Define mod id in a common place for everything to reference
     public static final String MOD_ID = "wildlands";

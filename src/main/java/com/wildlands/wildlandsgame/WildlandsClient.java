@@ -11,9 +11,9 @@ import net.neoforged.neoforge.client.gui.ConfigurationScreen;
 import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
 
 // This class will not load on dedicated servers. Accessing client side code from here is safe.
-@Mod(value = Wildlands.MODID, dist = Dist.CLIENT)
+@Mod(value = Wildlands.MOD_ID, dist = Dist.CLIENT)
 // You can use EventBusSubscriber to automatically register all static methods in the class annotated with @SubscribeEvent
-@EventBusSubscriber(modid = Wildlands.MODID, value = Dist.CLIENT)
+@EventBusSubscriber(modid = Wildlands.MOD_ID, value = Dist.CLIENT)
 public class WildlandsClient {
     public WildlandsClient(ModContainer container) {
         // Allows NeoForge to create a config screen for this mod's configs.
