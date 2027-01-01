@@ -1,0 +1,13 @@
+{
+  "itemGroup.wildlands": "Example Mod Tab",
+  "block.wildlands.example_block": "Example Block",
+  "item.wildlands.example_item": "Example Item",
+
+  "wildlands.configuration.title": "Wildlands Configs",
+  "wildlands.configuration.section.wildlands.common.toml": "Wildlands Configs",
+  "wildlands.configuration.section.wildlands.common.toml.title": "Wildlands Configs",
+  "wildlands.configuration.items": "Item List",
+  "wildlands.configuration.logDirtBlock": "Log Dirt Block",
+  "wildlands.configuration.magicNumberIntroduction": "Magic Number Text",
+  "wildlands.configuration.magicNumber": "Magic Number"
+}
